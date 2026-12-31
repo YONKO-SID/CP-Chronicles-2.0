@@ -22,6 +22,7 @@ January Phase Contributors
 | Siddhesh Gawade | SiddheshCodes4554 | Ajeenkya DY Patil University |
 | Arnav Sharma | arnav3367103-jpg | IIIT Allahabad |
 | Aritra Maji | aristra-byte | IIIT Allahabad |
+| Siddharth kumar jha | YONKO-SID | Dr Akhilesh Das Gupta College of Professional Studies |
 <!-- ADD ABOVE THIS -->
 <!-- example | Your Name | your-github-username | Your College Name | -->
 
